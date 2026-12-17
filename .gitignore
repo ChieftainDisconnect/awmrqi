@@ -1,0 +1,42 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dependencies and builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# local runtime state
+logs/
+.run/
+.rpc-credentials
+node-address.txt
+price-source.txt
+support-address.txt
+*.log
+
+# wallets and keys — never commit these
+*.keys
+*.wallet
+*.address.txt
+!wallets/README.md
+
+# official Monero binaries (download them yourself)
+monerod.exe
+monero-wallet-rpc.exe
+monero-wallet-cli.exe
+monero-*.exe
+
+# editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# caches and coverage
+.cache/
+coverage/
+*.eslintcache
